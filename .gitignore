@@ -1,0 +1,13 @@
+# Credentials & sensitive
+credentials.json
+.env
+
+# Output & data (file besar)
+output/
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
