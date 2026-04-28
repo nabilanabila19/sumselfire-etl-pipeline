@@ -13,11 +13,21 @@ SUMSEL_BBOX = {
 
 # Titik koordinat kota/kabupaten representatif di Sumsel
 SUMSEL_LOCATIONS = [
-    {"name": "Palembang",       "lat": -2.9761, "lon": 104.7458},
-    {"name": "OKI",             "lat": -3.5161, "lon": 105.7336},
-    {"name": "Musi Banyuasin",  "lat": -2.5272, "lon": 103.7583},
-    {"name": "Banyuasin",       "lat": -2.8833, "lon": 104.7667},
-    {"name": "Ogan Ilir",       "lat": -3.5000, "lon": 104.8333},
+    {"name": "Palembang",               "lat": -2.9761, "lon": 104.7458},
+    {"name": "OKI",                     "lat": -3.5161, "lon": 105.7336},
+    {"name": "Musi Banyuasin",          "lat": -2.5272, "lon": 103.7583},
+    {"name": "Banyuasin",               "lat": -2.8833, "lon": 104.7667},
+    {"name": "Ogan Ilir",               "lat": -3.5000, "lon": 104.8333},
+    {"name": "Muara Enim",              "lat": -3.6558, "lon": 103.7559},
+    {"name": "Musi Rawas",              "lat": -2.8833, "lon": 103.1000},
+    {"name": "Lahat",                   "lat": -3.7897, "lon": 103.5322},
+    {"name": "OKU",                     "lat": -4.0167, "lon": 104.3333},
+    {"name": "OKU Timur",               "lat": -4.1000, "lon": 104.9167},
+    {"name": "OKU Selatan",             "lat": -4.5000, "lon": 103.9000},
+    {"name": "Empat Lawang",            "lat": -3.9833, "lon": 103.0833},
+    {"name": "Prabumulih",              "lat": -3.4333, "lon": 104.2333},
+    {"name": "Pagar Alam",              "lat": -4.0167, "lon": 103.2500},
+    {"name": "Lubuklinggau",            "lat": -3.3000, "lon": 102.8667},
 ]
 
 # Parameter iklim yang diambil
