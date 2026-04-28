@@ -63,7 +63,7 @@ sumselfire-etl-pipeline/
 
 | Source | Data | Coverage | Access |
 |---|---|---|---|
-| **NASA POWER API** | Daily climate (temp, rain, humidity, wind, solar) | 5 locations in Sumsel | Free, no key required |
+| **NASA POWER API** | Daily climate (temp, rain, humidity, wind, solar) | 15 kabupaten/kota in Sumsel | Free, no key required |
 | **NASA FIRMS API** | Fire hotspot detection (VIIRS SNPP SP) | Entire South Sumatra bbox | Free MAP KEY required |
 | **Global Forest Watch** | Tree cover loss & carbon emissions | 15 kabupaten/kota in Sumsel | Free download |
 
@@ -73,8 +73,8 @@ sumselfire-etl-pipeline/
 
 ### 🔵 Extract
 
-**NASA POWER** — Daily climate data for 5 representative locations:
-- Palembang, OKI, Musi Banyuasin, Banyuasin, Ogan Ilir
+**NASA POWER** — Daily climate data for all 15 kabupaten/kota in South Sumatra:
+- Palembang, OKI, Musi Banyuasin, Banyuasin, Ogan Ilir, Muara Enim, Musi Rawas, Lahat, OKU, OKU Timur, OKU Selatan, Empat Lawang, Prabumulih, Pagar Alam, Lubuklinggau
 
 **NASA FIRMS** — Fire hotspot data using bounding box Sumsel:
 - `102.0, -4.5, 106.5, -1.5` (lon_min, lat_min, lon_max, lat_max)
@@ -107,7 +107,7 @@ Data saved to **2 destinations**:
 
 | Output File | Rows | Description |
 |---|---|---|
-| `nasa_power.csv` | **10,960** | Daily climate data (5 locations × 6 years) |
+| `nasa_power.csv` | **32,880** | Daily climate data (15 locations × 6 years) |
 | `firms_hotspot.csv` | **128,054** | Fire hotspot detections (2019–2024) |
 | `firms_monthly.csv` | **72** | Monthly fire aggregates (12 months × 6 years) |
 | `gfw_province.csv` | **6** | Annual tree cover loss — Sumsel province |
@@ -117,7 +117,7 @@ Data saved to **2 destinations**:
 **Coverage:** 2019–2024 | **Region:** Sumatera Selatan, Indonesia
 
 **15 Kabupaten/Kota covered:**
-Banyu Asin, Empat Lawang, Lahat, Lubuklinggau, Muara Enim, Musi Banyuasin, Musi Rawas, Ogan Ilir, Ogan Komering Ilir, Ogan Komering Ulu, Ogan Komering Ulu Selatan, Ogan Komering Ulu Timur, Pagar Alam, Palembang, Prabumulih
+Banyuasin, Empat Lawang, Lahat, Lubuklinggau, Muara Enim, Musi Banyuasin, Musi Rawas, OKI, OKU, OKU Selatan, OKU Timur, Ogan Ilir, Pagar Alam, Palembang, Prabumulih
 
 ---
 
@@ -213,3 +213,5 @@ The following files contain sensitive credentials and are **excluded from this r
 - `credentials.json` — Google Sheets service account private key
 - `output/` — Pipeline output (large files)
 - `data/` — Raw input data
+
+---
