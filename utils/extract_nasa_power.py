@@ -11,7 +11,7 @@ SUMSEL_BBOX = {
     "lon_max": 106.5
 }
 
-# Titik koordinat kota/kabupaten representatif di Sumsel
+# Titik koordinat kota/kabupaten di Sumsel
 SUMSEL_LOCATIONS = [
     {"name": "Palembang",               "lat": -2.9761, "lon": 104.7458},
     {"name": "OKI",                     "lat": -3.5161, "lon": 105.7336},

@@ -33,8 +33,8 @@ def extract_firms(start_date: str, end_date: str) -> pd.DataFrame:
 
     all_data = []
 
-    # FIRMS API hanya bisa query max 10 hari per request
-    # jadi kita loop per batch 10 hari
+    # FIRMS API
+    # loop per batch 10 hari
     start = datetime.strptime(start_date, "%Y-%m-%d")
     end = datetime.strptime(end_date, "%Y-%m-%d")
     current = start
@@ -56,7 +56,7 @@ def extract_firms(start_date: str, end_date: str) -> pd.DataFrame:
             response = requests.get(url, timeout=30)
             response.raise_for_status()
 
-            # Cek apakah response berisi data (bukan error message)
+            # Cek response berisi data (bukan error message)
             if "latitude" in response.text:
                 from io import StringIO
                 df_batch = pd.read_csv(StringIO(response.text))
@@ -75,7 +75,7 @@ def extract_firms(start_date: str, end_date: str) -> pd.DataFrame:
     if all_data:
         df = pd.concat(all_data, ignore_index=True)
 
-        # Filter hanya kolom yang relevan
+        # Filter kolom yang relevan
         relevant_cols = [
             "latitude", "longitude", "bright_ti4", "scan", "track",
             "acq_date", "acq_time", "satellite", "confidence",

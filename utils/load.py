@@ -98,7 +98,7 @@ def save_to_google_sheets(df: pd.DataFrame, spreadsheet_name: str, sheet_name: s
 
         spreadsheet = client.open(spreadsheet_name)
 
-        # Cek apakah sheet sudah ada, kalau belum buat baru
+        # Cek apakah sheet sudah ada, jika belum buat baru
         try:
             worksheet = spreadsheet.worksheet(sheet_name)
             worksheet.clear()

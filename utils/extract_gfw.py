@@ -3,7 +3,7 @@ from datetime import datetime
 import os
 
 
-# Path ke file GFW yang didownload
+# Path ke file GFW
 GFW_FILE = "data/IDN.xlsx"
 
 # Filter hanya Sumatera Selatan
